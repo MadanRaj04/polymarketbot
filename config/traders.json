@@ -1,0 +1,10 @@
+{
+  "traders": [
+    {
+      "address": "0x0000000000000000000000000000000000000000",
+      "username": "demo_trader",
+      "profile_pic_url": "https://via.placeholder.com/80",
+      "bio": "Replace with the trader's bio or description."
+    }
+  ]
+}

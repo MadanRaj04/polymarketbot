@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Polymarket Trader Tracker</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Polymarket Trader Tracker</h1>
+      <p>Monitor trader activity pulled from the Polymarket CLOB API.</p>
+    </header>
+    <main>
+      <section class="trader-list">
+        <h2>Tracked Traders</h2>
+        <div id="trader-cards" class="cards"></div>
+      </section>
+      <section class="trade-list">
+        <h2>Recent Trades</h2>
+        <div id="trade-table"></div>
+      </section>
+    </main>
+    <script src="/static/app.js"></script>
+  </body>
+</html>
